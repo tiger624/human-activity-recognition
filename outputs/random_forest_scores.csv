@@ -1,0 +1,4 @@
+Model,Data,Accuracy,Macro F1
+Random Forest,Training,1.0,1.0
+Random Forest,Validation,0.9171,0.9191
+Random Forest,Test,0.907,0.904

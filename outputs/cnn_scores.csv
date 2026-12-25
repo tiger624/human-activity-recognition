@@ -1,0 +1,4 @@
+Model,Data,Accuracy,Macro F1
+CNN,Training,0.9624,0.965
+CNN,Validation,0.9043,0.9082
+CNN,Test,0.9091,0.9091

@@ -1,0 +1,6 @@
+.venv/
+UCI HAR Dataset/
+models/
+__pycache__/
+.idea/
+*.zip
